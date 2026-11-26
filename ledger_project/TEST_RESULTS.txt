@@ -1,0 +1,9 @@
+Offline verification of the packaged working code
+
+Command: python -m unittest discover -s tests -v
+Result: 69 tests passed, OK
+Python: 3.12.14
+
+The original 50 tests and 19 ETH volatility tests are included.
+This test result does not replace live trading or attack-test evidence.
+Trading Python files are byte-identical to the uploaded working project.
